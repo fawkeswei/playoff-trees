@@ -1,0 +1,26 @@
+{
+  "round_count": 3,
+  "rounds": [
+    {
+      "matches": [
+        { "home_team_name": "1A", "away_team_name": "4B", "date": "2027-01-02", "is_date_set": true },
+        { "home_team_name": "1B", "away_team_name": "4A", "date": "2027-01-02", "is_date_set": true },
+        { "home_team_name": "2A", "away_team_name": "3B", "date": "2027-01-02", "is_date_set": true },
+        { "home_team_name": "2B", "away_team_name": "3A", "date": "2027-01-02", "is_date_set": true }
+      ]
+    },
+    {
+      "reseeded": true,
+      "matches": [
+        { "home_team_name": "WQF", "away_team_name": "WQF", "date": "2027-01-04", "is_date_set": true },
+        { "home_team_name": "WQF", "away_team_name": "WQF", "date": "2027-01-04", "is_date_set": true }
+      ]
+    },
+    {
+      "matches": [
+        { "home_team_name": "WSF1", "away_team_name": "WSF2", "date": "2027-01-05", "is_date_set": true }
+      ]
+    }
+  ],
+  "third_place_match": { "home_team_name": "LSF1", "away_team_name": "LSF2", "date": "2027-01-05", "is_date_set": true }
+}
